@@ -69,7 +69,7 @@ Additional breakdowns: monthly seasonality, country/region, top and bottom produ
 | File | Description |
 |------|-------------|
 | [Uploading AdventureWorks.ipynb…]() | Data cleaning notebook (Python / pandas) 
-| [01_Build_Database.sql](https://github.com/user-attachments/files/35433331/01_Build_Database.sql) | Creates the database, tables, views, and loads the data 
+| [01_Build_Database.sql](https://github.com/user-attachments/files/35576817/01_Build_Database.sql) | Creates the database, tables, views, and loads the data 
 | [Uploading 02_Analysis_Queries.sql…]() | Analytical SQL queries for the KPIs and breakdowns |
 | https://drive.google.com/file/d/1LFaxoWtZtVxC8cHWwy5-6oYVhdvW8GVQ/view?usp=drive_link | Power BI dashboard (data imported from SQL Server) |
 | https://drive.google.com/file/d/1wQBn3asJYyimvVK7cVcH3z4osla5ifBO/view?usp=drive_link | Tableau workbook: YoY and seasonality |
