@@ -66,31 +66,26 @@ Additional breakdowns: monthly seasonality, country/region, top and bottom produ
 **Eng. Adham Osama Mohammed**
 
 ## Project Files
-| File | Description |
-|------|-------------|
-| [Uploading AdventureWorks.ipynb…]() | Data cleaning notebook (Python / pandas) 
-| [01_Build_Database.sql](https://github.com/user-attachments/files/35576817/01_Build_Database.sql) | Creates the database, tables, views, and loads the data 
-| [Uploading 02_Analysis_Queries.sql…]() | Analytical SQL queries for the KPIs and breakdowns |
-| https://drive.google.com/file/d/1LFaxoWtZtVxC8cHWwy5-6oYVhdvW8GVQ/view?usp=drive_link | Power BI dashboard (data imported from SQL Server) |
-| https://drive.google.com/file/d/1wQBn3asJYyimvVK7cVcH3z4osla5ifBO/view?usp=drive_link | Tableau workbook: YoY and seasonality |
-| [AdventureWorks Sales Overview.xlsx](https://github.com/user-attachments/files/35433655/AdventureWorks.Sales.Overview.xlsx) | Excel sales overview workbook |
-| [AdventureWorks Sales Analysis.pdf](https://github.com/user-attachments/files/35434164/AdventureWorks.Sales.Analysis.pdf) | Final Presentation |
+
+All project files (data cleaning notebook, SQL scripts, Power BI dashboard, Tableau workbook, Excel workbook, and the final presentation) are available in the Google Drive folder below:
+
+[AdventureWorks Project Files (Google Drive)](https://drive.google.com/drive/folders/1az5c1Y_teqH3ZSdW2-4wDPYjSHL1_6Zj?usp=drive_link)
 
 ### Repository Structure
 ```
 AdventureWorks-Sales-Analysis/
 ├── README.md
-├── data/
-│   └── AdventureWorks_Sales_Overview.xlsx
 ├── python/
 │   └── AdventureWorks.ipynb
 ├── sql/
 │   ├── 01_Build_Database.sql
 │   └── 02_Analysis_Queries.sql
-├── powerbi/
-│   └── Final_project.pbix
-└── tableau/
-    └── Page11_YoY_Seasonality.twbx
+├── data/
+│   └── AdventureWorks_Sales_Overview.xlsx
+├── tableau/
+│   └── Page11_YoY_Seasonality.twbx
+└── powerbi/
+    └── Final_project.pbix
 ```
 
 ### How to Reproduce
