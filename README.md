@@ -92,8 +92,9 @@ AdventureWorks-Sales-Analysis/
 1. Run `python/AdventureWorks.ipynb` on the raw `AdventureWorks.xlsx` to produce `AdventureWorks_Clean.xlsx`.
 2. Import the clean sheets into SQL Server, then run `sql/01_Build_Database.sql`.
 3. Run `sql/02_Analysis_Queries.sql` to reproduce the analysis.
-4. Open `Final_project.pbix` in Power BI Desktop and point the data source to your SQL Server instance.
-5. Open `Page11_YoY_Seasonality.twbx` in Tableau.
+4. Open `Page11_YoY_Seasonality.twbx` in Tableau.
+5. Open `Final_project.pbix` in Power BI Desktop and point the data source to your SQL Server instance.
+
 
 ## Tools
 Python (pandas), SQL Server, Power BI, Excel, Tableau
